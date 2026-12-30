@@ -1,0 +1,10 @@
+/* stringer's own rules. The template's theme (src/index.css) is a shared part and is kept
+   byte-identical with the template, so nothing of ours goes in it. */
+@layer base {
+  /* A form control sits inside a muted label on many screens (Desk, Claims, Trail, the forms):
+     what a person types is text, not a caption, so it never inherits the label's grey. A
+     utility class on the control still wins. */
+  input, textarea, select {
+    color: var(--color-foreground);
+  }
+}

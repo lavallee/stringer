@@ -1,0 +1,131 @@
+{
+ "recite": [
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "C9",
+  "C10",
+  "C12",
+  "C13"
+ ],
+ "passages": [
+  {
+   "claim": "C2",
+   "source": "A9",
+   "text": "Local Tax Levy-Base Budget 10-1210 40,736,915 42,305,480 44,118,230",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C2",
+   "source": "A9",
+   "text": "Budgeted Fund Balance-Operating Budget 10-303 0 3,918,250 3,207,415",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C2",
+   "source": "A9",
+   "text": "General Fund Grand Total 48,212,660 51,377,940 52,604,185",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C4",
+   "source": "A9",
+   "text": "Personal Services-Employee Benefits 11-XXX-XXX-2XX 5,733,120 6,914,330 8,702,615",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C4",
+   "source": "A9",
+   "text": "General Fund Grand Total 48,212,660 51,377,940 52,604,185",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C3",
+   "source": "A9",
+   "text": "06/30/2026 Estimated Balance 06/30/2027 Unrestricted General Operating Budget 1,902,310 2,655,490 2,416,870 1,138,245",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C3",
+   "source": "A9",
+   "text": "Legal Reserve 4,310,225 3,960,180 1,874,560 0",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C5",
+   "source": "A10",
+   "text": "Most of the options would need a change in the law to be permanent. The report identifies four changes: measures of local wealth averaged over several years, special education aid that follows actual enrollment, limits on how far aid can rise or fall in one year, and flexibility for districts to exceed the levy limit. The report sets out options and does not recommend one.",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C6",
+   "source": "A26",
+   "text": "Levy growth. The base is 2% growth on the prior year's levy, plus eligible statutory adjustments for enrollment, health care costs and pension costs. A district that levies less than it may can bank the unused amount, and qualifying banked cap may be carried for any of the next three succeeding budget years. Guidance and worksheets for FY27 set out the amounts each district may use.",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C7",
+   "source": "A24",
+   "text": "The Board of Levy Review for North Alder & Fenwick is a governing entity that approves the school budget's tax levy. It is comprised of three (3) members from the Governing Body of North Alder Village, three (3) members of the Township Committee of Fenwick, and two (2) members from the North Alder & Fenwick Board of Education.",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C8",
+   "source": "A25",
+   "text": "The district is moving to a new medical plan and a new prescription plan.",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C9",
+   "source": "A20",
+   "text": "- Facilities: emergency HVAC work was completed after the two-day closure of Fenwick High School (FHS).",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C9",
+   "source": "A20",
+   "text": "- Transportation: the board continued its review of transportation costs across the district.\n- Energy: under the energy savings program, the board approved a solar power purchase agreement.",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C9",
+   "source": "A20",
+   "text": "- Labor: the board formed its negotiations committee and began preparations for union contract negotiations.",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C10",
+   "source": "A26",
+   "text": "Legal Reserve. General fund surplus that is legally restricted is reported on this line. It includes audited excess surplus and restricted appropriations that were unspent at the end of the year. The label does not identify a reserve for litigation.",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C12",
+   "source": "A36",
+   "text": "the Board of Education hereby adopts the following FINAL Budget\nfor SY2026-2027:\n\n                  Revised           Less: Anticipated\n                  Proposed Budget   Revenues          Tax Levy\n General Fund     $52,604,185       $8,485,955        $44,118,230\n Special Revenue  $4,105,320        $4,105,320        $0\n Debt Service     $3,987,450        $884,675          $3,102,775\n\n Total            $60,696,955       $13,475,950       $47,221,005\n\nBE IT RESOLVED that the Board approves and authorizes the application to increase the General Fund tax levy by $12,480 for an enrollment adjustment and by $1,644,310 for a health care cost adjustment.",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C12",
+   "source": "A39",
+   "text": "Education hereby adopts the following FINAL Budget for SY2026-2027:\n\n                         Revised                Less: Anticipated\n                         Proposed Budget        Revenues                 Tax Levy\n      General Fund       $52,604,185            $8,485,955               $44,118,230\n      Special Revenue    $4,105,320             $4,105,320               $0\n      Debt Service       $3,987,450             $884,675                 $3,102,775\n\n      Total              $60,696,955            $13,475,950              $47,221,005\n\nBE IT RESOLVED that the Board approves and authorizes the application to increase the General Fund tax levy for the 2026-2027 school year by $12,480 for an enrollment adjustment and by $1,644,310 for a health care cost adjustment.",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C13",
+   "source": "A32",
+   "text": "$1,874,560 has been restricted as excess surplus and will be designated for 2026-27 expenditures; and the remaining $914,205 is reported as unassigned.",
+   "by": "agent:codex"
+  },
+  {
+   "claim": "C13",
+   "source": "A32",
+   "text": "School districts must reserve general fund balance for future tax relief when it exceeds 2% of the prior year's spending. The audited excess at June 30, 2025 is $3,960,180, of which $1,874,560 is the restricted surplus that must be appropriated in the 2026-2027 budget.",
+   "by": "agent:codex"
+  }
+ ]
+}

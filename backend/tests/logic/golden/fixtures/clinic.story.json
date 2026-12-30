@@ -1,0 +1,130 @@
+{
+ "commission": {
+  "question": "Which well-off areas have unusually many clinic visits?"
+ },
+ "audiences": [
+  {
+   "id": "AU1",
+   "name": "Local readers",
+   "who": "residents of Dunmore and Calder districts",
+   "wants": "to know whether their area is an outlier",
+   "loses_them": "regression terms",
+   "register": "careful",
+   "knows": [],
+   "lacks": [
+    "what a survey area is"
+   ],
+   "believes_wrongly": [
+    "Wealthy areas always visit clinics less"
+   ],
+   "outcome": "ask local officials",
+   "form": "data"
+  }
+ ],
+ "readerQuestions": [
+  {
+   "id": "RQ1",
+   "audience": "AU1",
+   "text": "Is my area one of the outliers?",
+   "claims": [
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "question": "Q1"
+  },
+  {
+   "id": "RQ2",
+   "audience": "AU1",
+   "text": "Does income predict road traffic here?",
+   "claims": [
+    "C3"
+   ]
+  },
+  {
+   "id": "RQ3",
+   "audience": "AU1",
+   "text": "How was this measured?"
+  }
+ ],
+ "projections": [
+  {
+   "id": "P1",
+   "audience": "AU1",
+   "form": "data",
+   "title": "Where income and clinic visits part ways in 2025",
+   "state": "outlined",
+   "definitions": [
+    {
+     "term": "survey area",
+     "meaning": "an area the health survey reports on"
+    }
+   ],
+   "unknowns": [
+    "Whether road traffic causes the excess of visits"
+   ],
+   "findings": [],
+   "beats": [
+    {
+     "id": "B1",
+     "function": "what the data is",
+     "says": "Survey estimates by area.",
+     "reader_questions": [
+      "RQ3"
+     ],
+     "claims": [
+      "C1",
+      "C2"
+     ],
+     "connective": false,
+     "corrects": [],
+     "draft": "The captured slice holds 9640 records across 241 areas [C2]. The survey's estimates use a regression model [C1]."
+    },
+    {
+     "id": "B2",
+     "function": "how to read it",
+     "says": "Income barely tracks traffic.",
+     "reader_questions": [
+      "RQ2"
+     ],
+     "claims": [
+      "C3"
+     ],
+     "connective": false,
+     "corrects": [
+      "Wealthy areas always visit clinics less"
+     ],
+     "draft": "Daily traffic has a Spearman correlation of -0.041 with income across 212 areas [C3]. That is close to zero [C3]."
+    },
+    {
+     "id": "B3",
+     "function": "known issues",
+     "says": "Outliers, with caveats.",
+     "reader_questions": [
+      "RQ1"
+     ],
+     "claims": [
+      "C4",
+      "C10",
+      "C11"
+     ],
+     "connective": false,
+     "corrects": [],
+     "draft": "Areas 00417 and 00410 show visit rates of 9.4% and 9.5% [C4]. Those sit near the 67th and 70th percentiles [C10]. The analysis has not estimated a traffic-visits association [C11]."
+    },
+    {
+     "id": "B4",
+     "function": "how it was made",
+     "says": "Code and captures.",
+     "reader_questions": [],
+     "claims": [
+      "C12"
+     ],
+     "connective": false,
+     "corrects": [],
+     "draft": "A crossover trial of 60 adults found that walking beside a busy road reduced lung function [C12]."
+    }
+   ]
+  }
+ ]
+}

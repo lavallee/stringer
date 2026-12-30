@@ -1,0 +1,90 @@
+[
+ {
+  "ts": "2026-08-13T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A4",
+  "to": "B",
+  "from": "?"
+ },
+ {
+  "ts": "2026-08-13T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A14",
+  "to": "A",
+  "from": "?"
+ },
+ {
+  "ts": "2026-08-13T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A15",
+  "to": "A",
+  "from": "?"
+ },
+ {
+  "ts": "2026-08-13T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A16",
+  "to": "A",
+  "from": "?"
+ },
+ {
+  "ts": "2026-08-13T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A21",
+  "to": "B",
+  "from": "?"
+ },
+ {
+  "ts": "2026-08-13T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A22",
+  "to": "C",
+  "from": "?"
+ },
+ {
+  "ts": "2026-08-13T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A24",
+  "to": "A",
+  "from": "?"
+ },
+ {
+  "ts": "2026-08-13T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A27",
+  "to": "D",
+  "from": "?"
+ },
+ {
+  "ts": "2026-08-13T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A30",
+  "to": "B",
+  "from": "?"
+ },
+ {
+  "ts": "2026-08-13T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A31",
+  "to": "B",
+  "from": "?"
+ },
+ {
+  "ts": "2026-08-13T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "P1",
+  "to": "A",
+  "from": "?"
+ }
+]

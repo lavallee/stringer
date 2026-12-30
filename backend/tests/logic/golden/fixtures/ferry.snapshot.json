@@ -1,0 +1,836 @@
+{
+ "schema": "flip-snapshot/1",
+ "generated": "2026-08-13T18:00:00Z",
+ "root": "<desk>/ferry-cancellations",
+ "notebook": {
+  "slug": "ferry-cancellations",
+  "uid": "nb-80345103",
+  "title": "Are the ferries getting more reliable?",
+  "kind": "pursuit",
+  "status": "active",
+  "created": "2026-08-13",
+  "updated": "2026-08-13",
+  "visibility": "internal",
+  "workflow": null,
+  "idle_days": 0,
+  "draft_versions": [],
+  "question_plan": null
+ },
+ "sources": [
+  {
+   "id": "A4",
+   "title": "2025 Passenger Crossing Study | Quayside Research",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.quayside-research.example/releases/2025-passenger-crossing-study",
+   "local": "sources/raw/A4/capture.html",
+   "status": "captured",
+   "grade": "B",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "survey",
+    "method": "passenger panel survey; a non-boarding trip is one to the pier that ended without boarding",
+    "n": "6,120 regular passengers",
+    "vintage": "2025-06",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a4.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-13T09:00:00Z",
+    "sha256": "58ecdf49ea2a779d15b460a61a50acb25259201c1ffd96b34e9a987025d2fe4e",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A4.txt",
+   "cited_by": [
+    "C1"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-13T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A14",
+   "title": "ports.westmark.example/trends/quarterly",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://ports.westmark.example/trends/quarterly",
+   "local": "sources/raw/A14/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "platform-data",
+    "method": "port register rollup, quarterly",
+    "n": "every scheduled sailing in the port register",
+    "vintage": "2024-06",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a14.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-13T09:00:00Z",
+    "sha256": "ab0f9cb4afdb79cb81d1ba8a1114f73f7e753666aaa7f9bc6d7358162cc443b7",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A14.txt",
+   "cited_by": [
+    "C4"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-13T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A15",
+   "title": "ports.westmark.example/data/sailings",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://ports.westmark.example/data/sailings",
+   "local": "sources/raw/A15/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "platform-data",
+    "method": "port register annual count",
+    "n": "scheduled sailings, 2010 to 2023",
+    "vintage": "2023",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a15.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-13T09:00:00Z",
+    "sha256": "12c5a36e263e30dcc20fb612837a36aa694b3a03d428435e6dfad2e3deae2d3a",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A15.txt",
+   "cited_by": [
+    "C4"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-13T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A16",
+   "title": "law.westmark.example/title-12/section-88",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://law.westmark.example/title-12/section-88",
+   "local": "sources/raw/A16/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "current text of the ferry service rule",
+    "vintage": "2026-08",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a16.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-13T09:00:00Z",
+    "sha256": "9466dc4cd7e24eac34c40f44ded586df44c57f52c9d8954af274021b6eff1516",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A16.txt",
+   "cited_by": [
+    "C3"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-13T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A21",
+   "title": "library.ports-laboratory.example/reports/71",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://library.ports-laboratory.example/reports/71",
+   "local": "sources/raw/A21/capture.html",
+   "status": "captured",
+   "grade": "B",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "synthesis",
+    "method": "Ports Laboratory synthesis of surveys and pier counts",
+    "n": "41-page literature review",
+    "vintage": "2024-08",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a21.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-13T09:00:00Z",
+    "sha256": "c5c118ab88def0e8a0ca37b03d5705982e80c0069b54269182d71609854c632a",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A21.txt",
+   "cited_by": [
+    "C1",
+    "C2",
+    "C3"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-13T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A22",
+   "title": "www.dockaid.example/2025-reliability-report",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.dockaid.example/2025-reliability-report",
+   "local": "sources/raw/A22/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "measured",
+    "method": "operator telemetry, headline figures only",
+    "n": "not stated on the page",
+    "vintage": "2025",
+    "base_defined": false
+   },
+   "notes": "",
+   "path": "references/a22.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-13T09:00:00Z",
+    "sha256": "19a78e7179c4c26ad36a8b400262a7d81b72928d26e2a2eff29ced80af502613",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A22.txt",
+   "cited_by": [
+    "C5"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-13T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A24",
+   "title": "crossings.westmark.example/data",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://crossings.westmark.example/data",
+   "local": "sources/raw/A24/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "crossings office programme page",
+    "vintage": "2026-08",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a24.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-13T09:00:00Z",
+    "sha256": "7cd2ceb326d95d8a2038df98403f38aee072d6bb61d654ca25a2bfed78fc8ac9",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A24.txt",
+   "cited_by": [
+    "C6"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-13T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A27",
+   "title": "quayside-weekly.example/2026-crossing-study",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://quayside-weekly.example/2026-crossing-study",
+   "local": "sources/raw/A27/capture.html",
+   "status": "captured",
+   "grade": "D",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "derivative",
+   "freshness": "fresh",
+   "support": {
+    "basis": "survey",
+    "method": "trade-press write-up of the 2026 study",
+    "vintage": "2026-08",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a27.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-13T09:00:00Z",
+    "sha256": "c148fdbf311c993d884c8ebbc785b1cb7e9b956a0836760c0f0664aa83c3b30a",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-13T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A30",
+   "title": "2024 Passenger Crossing Study | Quayside Research",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.quayside-research.example/releases/2024-passenger-crossing-study",
+   "local": "sources/raw/A30/capture.html",
+   "status": "captured",
+   "grade": "B",
+   "grade_reason": "",
+   "capture_fidelity": "unknown",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "survey",
+    "method": "passenger panel survey",
+    "n": "7,480 regular passengers",
+    "vintage": "2024-06",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a30.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-13T09:00:00Z",
+    "sha256": "0b58f3ee252f39262006824fbbbf907b8356dd844295821630b966f8cfc4fbb3",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A30.txt",
+   "cited_by": [
+    "C1"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-13T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A31",
+   "title": "2023 Passenger Crossing Study | Quayside Research",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.quayside-research.example/releases/2023-passenger-crossing-study",
+   "local": "sources/raw/A31/capture.html",
+   "status": "captured",
+   "grade": "B",
+   "grade_reason": "",
+   "capture_fidelity": "unknown",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "survey",
+    "method": "passenger panel survey",
+    "n": "11,300 regular passengers",
+    "vintage": "2023-06",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a31.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-13T09:00:00Z",
+    "sha256": "0f72a87177ce92af3bfa9e576370fe7912ae56dac0512efd7005642c44ad0aab",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A31.txt",
+   "cited_by": [
+    "C1"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-13T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "P1",
+   "title": "preprints.example/abs/2203.0088",
+   "description": "web source",
+   "kind": "paper",
+   "url": "https://preprints.example/abs/2203.0088",
+   "local": "sources/raw/P1/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "faithful",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "measured",
+    "method": "observers at the pier: a sailing counted if it left within ten minutes",
+    "n": "640 sailings from all 58 open piers of the Outer Sound",
+    "vintage": "2022-03",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/p1.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-13T09:00:00Z",
+    "sha256": "91e181b2559a7baaacb7678992787c6ac372beb87fec436d0d441e323e976cf8",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/P1.txt",
+   "cited_by": [
+    "C2"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-13T09:05:00Z"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Quayside Research's non-boarding rate — the share of regular passengers who went to a pier and did not board — fell from 22% (2023) to 18% (2024) to 13% (2025), the series' three-year low.",
+   "summary": "Quayside Research's non-boarding rate — the share of regular passengers who went to a pier and did not board — fell from 22% (2023) to 18% (2024) to 13% (2025)…",
+   "status": "verified",
+   "load_bearing": true,
+   "sources": [
+    "A4",
+    "A21",
+    "A30",
+    "A31"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A4",
+     "role": "evidence"
+    },
+    {
+     "ref": "A21",
+     "role": "evidence"
+    },
+    {
+     "ref": "A30",
+     "role": "evidence"
+    },
+    {
+     "ref": "A31",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 4,
+   "exposure": "bent",
+   "value": "22→18→13",
+   "unit": null,
+   "notes": "Same survey each year, but reported by passengers, and the sample shrank. The 2023 figure is also quoted in the Ports Laboratory review.",
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [
+    {
+     "by": "agent:claude",
+     "at": "2026-08-13T12:53:06Z",
+     "method": "adversarial",
+     "against": [
+      "A4",
+      "A21"
+     ],
+     "note": "The question and the definition are the same in all three years."
+    }
+   ],
+   "derives_from": [],
+   "path": "claims/quayside-research-s-non-boarding-rate-the-share.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T10:00:00Z"
+  },
+  {
+   "id": "C2",
+   "text": "The measured 2022 baseline for sailings was poor: 73.4% of 640 Outer Sound sailings left within ten minutes of schedule, against operators' self-reported 95-98% punctuality.",
+   "summary": "The measured 2022 baseline for sailings was poor: 73.4% of 640 Outer Sound sailings left within ten minutes of schedule, against operators' self-reported 95-98…",
+   "status": "verified",
+   "load_bearing": true,
+   "sources": [
+    "A21",
+    "P1"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A21",
+     "role": "evidence"
+    },
+    {
+     "ref": "P1",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 2,
+   "exposure": "bent",
+   "value": "73.4",
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [
+    {
+     "by": "agent:claude",
+     "at": "2026-08-13T12:58:46Z",
+     "method": "independent-sources",
+     "against": [
+      "P1",
+      "A21"
+     ],
+     "note": "The field study and the review give the same figure."
+    }
+   ],
+   "derives_from": [],
+   "path": "claims/the-measured-2022-baseline-for-sailings-was-poor.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T10:00:00Z"
+  },
+  {
+   "id": "C3",
+   "text": "Subsidised piers are required to average greater than 97% annual availability per berth (12 WSC 88.116(b)), with exclusions for weather closures.",
+   "summary": "Subsidised piers are required to average greater than 97% annual availability per berth (12 WSC 88.116(b)), with exclusions for weather closures.",
+   "status": "verified",
+   "load_bearing": true,
+   "sources": [
+    "A16",
+    "A21"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A16",
+     "role": "evidence"
+    },
+    {
+     "ref": "A21",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 2,
+   "exposure": "bent",
+   "value": ">97",
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [
+    {
+     "by": "agent:claude",
+     "at": "2026-08-13T12:52:56Z",
+     "method": "independent-sources",
+     "against": [
+      "A16",
+      "A21"
+     ],
+     "note": "The rule and the review agree on the threshold."
+    }
+   ],
+   "derives_from": [],
+   "path": "claims/subsidised-piers-are-required-to-average-greater-than.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T10:00:00Z"
+  },
+  {
+   "id": "C4",
+   "text": "Scheduled public sailings grew from 21,480 (2022) to 24,905 (2023), with quarterly growth of 4-7% continuing through the second quarter of 2024.",
+   "summary": "Scheduled public sailings grew from 21,480 (2022) to 24,905 (2023), with quarterly growth of 4-7% continuing through the second quarter of 2024.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A15",
+    "A14"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A15",
+     "role": "evidence"
+    },
+    {
+     "ref": "A14",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 2,
+   "exposure": "bent",
+   "value": "24905",
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/scheduled-public-sailings-grew-from-21-480-2022.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T10:00:00Z"
+  },
+  {
+   "id": "C5",
+   "text": "DockAid's 2025 reliability report states that 71% of attempted crossings succeed and that 35% of cancellations happen at berths that appear open.",
+   "summary": "DockAid's 2025 reliability report states that 71% of attempted crossings succeed and that 35% of cancellations happen at berths that appear open.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A22"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A22",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 1,
+   "exposure": "bent",
+   "value": "71",
+   "unit": null,
+   "notes": "Headline figures only; the denominator is not defined on the page.",
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/dockaid-s-2025-reliability-report-states-that-71.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T10:00:00Z"
+  },
+  {
+   "id": "C6",
+   "text": "No public, regional dataset of measured sailing punctuality exists as of August 2026: the availability returns required by 12 WSC 88.112 go to a portal open only to operators.",
+   "summary": "No public, regional dataset of measured sailing punctuality exists as of August 2026: the availability returns required by 12 WSC 88.112 go to a portal open on…",
+   "status": "asserted",
+   "load_bearing": true,
+   "sources": [
+    "A24"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A24",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 1,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/no-public-regional-dataset-of-measured-sailing-punctuality.md",
+   "by": "agent:codex",
+   "at": "2026-08-13T10:00:00Z"
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "text": "Did the share of passengers who miss a crossing measurably fall between 2023 and 2026?",
+   "reporting": [],
+   "status": "answered",
+   "status_note": null,
+   "closed_reason": null,
+   "answered_at": "2026-08-13T12:00:00Z",
+   "path": "questions/q1.md",
+   "by": "human:reporter",
+   "at": "2026-08-13T08:00:00Z",
+   "review_by": null,
+   "reopen_when": [
+    "The 2026 study becomes readable at its publisher"
+   ],
+   "resolves_via": [],
+   "formulations": [],
+   "evidence": [
+    {
+     "anchor": "c721aa68cfa6762de575d99d",
+     "date": "2026-08-13",
+     "text": "The 2025 study gives 13%, from 18% and 22%; one survey, one definition.",
+     "answers": null,
+     "zero_yield": null,
+     "sources": [
+      "A4",
+      "A30",
+      "A31"
+     ]
+    },
+    {
+     "anchor": "ae26c0ea618d442979080cad",
+     "date": "2026-08-13",
+     "text": "The review holds the 2022 field figure, 73.4% of 640 sailings, against self-reported 95-98%.",
+     "answers": null,
+     "zero_yield": null,
+     "sources": [
+      "A21",
+      "P1"
+     ]
+    }
+   ],
+   "answer": "Yes, on the measure passengers report: the non-boarding rate fell from 22% to 13% between 2023 and 2025 [C1], while sailings grew [C4]. Measured punctuality has only a 2022 baseline [C2] and no public series since [C6].",
+   "answer_revisions": []
+  },
+  {
+   "id": "Q2",
+   "text": "Does the 2026 study change the picture?",
+   "reporting": [],
+   "status": "open",
+   "status_note": null,
+   "closed_reason": null,
+   "answered_at": null,
+   "path": "questions/q2.md",
+   "by": "human:reporter",
+   "at": "2026-08-13T08:00:00Z",
+   "review_by": null,
+   "reopen_when": [],
+   "resolves_via": [],
+   "formulations": [],
+   "evidence": [
+    {
+     "anchor": "85de2d4675002af8be24499c",
+     "date": "2026-08-13",
+     "text": "Only a trade-press write-up is held; the study itself is not.",
+     "answers": null,
+     "zero_yield": null,
+     "sources": [
+      "A27"
+     ]
+    }
+   ],
+   "answer": null,
+   "answer_revisions": []
+  }
+ ],
+ "decisions": [],
+ "commissions": [],
+ "passed": [
+  {
+   "ts": "2026-08-13T12:47:30Z",
+   "text": "Trade-press coverage of the crossing studies as evidence",
+   "reason": "It restates the publisher's release and adds no data.",
+   "url": null,
+   "actor": "agent:claude"
+  }
+ ],
+ "leads": []
+}

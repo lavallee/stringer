@@ -1,0 +1,267 @@
+{
+ "commission": {
+  "question": "Are the ferries getting more reliable?",
+  "reader_change": "Passengers can plan trips knowing the real odds.",
+  "harm": "Naming a single small operator could hurt its crew.",
+  "commissioned_by": "human:reporter",
+  "commissioned_at": "2026-08-01T12:00:00.000Z"
+ },
+ "audiences": [
+  {
+   "id": "AU1",
+   "name": "Passengers",
+   "who": "people who cross by ferry every week",
+   "wants": "to know whether a boat will leave when they arrive",
+   "loses_them": "regulatory jargon",
+   "register": "plain, direct",
+   "knows": [
+    "sailings are sometimes cancelled"
+   ],
+   "lacks": [
+    "what availability measures",
+    "who reports it"
+   ],
+   "believes_wrongly": [
+    "Operators report how often a sailing leaves",
+    "  Ferries   are cancelled half the time "
+   ],
+   "outcome": "plan a trip",
+   "form": "explainer"
+  },
+  {
+   "id": "AU3",
+   "name": "Freight managers",
+   "wants": "",
+   "knows": [],
+   "lacks": [],
+   "believes_wrongly": [],
+   "form": "answer"
+  }
+ ],
+ "readerQuestions": [
+  {
+   "id": "RQ1",
+   "audience": "AU1",
+   "text": "Will the ferry sail when I get there?",
+   "claims": [
+    "C1",
+    "C2"
+   ],
+   "question": "Q1",
+   "locked_at": "2026-08-02T00:00:00.000Z",
+   "locked_by": "human:reporter"
+  },
+  {
+   "id": "RQ2",
+   "audience": "AU1",
+   "text": "Who checks that sailings actually leave?",
+   "claims": [
+    "C3",
+    "C6"
+   ]
+  },
+  {
+   "id": "RQ3",
+   "audience": "AU1",
+   "text": "Are there more   sailings than there used to be?",
+   "claims": [
+    "C4"
+   ]
+  },
+  {
+   "id": "RQ4",
+   "audience": "AU1",
+   "text": "Does the 2026 “DockAid” report change the picture? ⛴️",
+   "question": "Q2"
+  },
+  {
+   "id": "RQ5",
+   "audience": "AU3",
+   "text": "What availability does a freight firm need to plan around?"
+  },
+  {
+   "id": "RQ6",
+   "audience": "AU1",
+   "text": "Withdrawn question",
+   "withdrawn": {
+    "at": "2026-08-03T00:00:00.000Z",
+    "by": "human:reporter",
+    "reason": "duplicate"
+   },
+   "claims": [
+    "C9"
+   ]
+  }
+ ],
+ "derived": [
+  "C3"
+ ],
+ "projections": [
+  {
+   "id": "P1",
+   "audience": "AU1",
+   "form": "explainer",
+   "title": "Can you count on the ferry?",
+   "state": "drafted",
+   "definitions": [
+    {
+     "term": "non-boarding trip",
+     "meaning": "a trip to the pier that ends without boarding"
+    },
+    {
+     "term": "availability",
+     "meaning": ""
+    },
+    {
+     "term": "  ",
+     "meaning": "blank term"
+    },
+    {
+     "term": "Café",
+     "meaning": "a small restaurant"
+    }
+   ],
+   "unknowns": [
+    "Whether the 2026 figure holds",
+    "  ",
+    "How often the self-reported punctuality is audited"
+   ],
+   "findings": [],
+   "beats": [
+    {
+     "id": "B1",
+     "function": "question",
+     "says": "Passengers want to know whether ferries sail.",
+     "reader_questions": [
+      "RQ1"
+     ],
+     "claims": [],
+     "connective": true,
+     "corrects": [],
+     "draft": "Can you count on the ferry when you reach the pier?"
+    },
+    {
+     "id": "B2",
+     "function": "short answer",
+     "says": "Failed trips are falling.",
+     "reader_questions": [
+      "RQ1"
+     ],
+     "claims": [
+      "C1"
+     ],
+     "connective": false,
+     "corrects": [
+      "Ferries are cancelled half the time"
+     ],
+     "draft": "Quayside Research's survey found the non-boarding rate fell from 22% in 2023 to 18% in 2024 to 13% in 2025 [C1]. That is the series' three-year low. [C1]\n\nA non-boarding trip is a trip to the pier that ends without boarding [C1]."
+    },
+    {
+     "id": "B3",
+     "function": "how it works",
+     "says": "Pier counts and the service rule measure it differently.",
+     "reader_questions": [
+      "RQ2"
+     ],
+     "claims": [
+      "C2",
+      "C3"
+     ],
+     "connective": false,
+     "corrects": [],
+     "figure": "punctuality-chart",
+     "draft": "In 2022, 73.4% of 640 Outer Sound sailings left on time [C2]. Operators self-reported 95-98% punctuality [C2]. Subsidised berths must average greater than 97% availability under 12 WSC 88.116(b) [C3]. Availability is the share of time a berth is open [C3]."
+    },
+    {
+     "id": "B4",
+     "function": "what people get wrong",
+     "says": "Counts of sailings are not reliability.",
+     "reader_questions": [
+      "RQ3"
+     ],
+     "claims": [
+      "C4",
+      "C5"
+     ],
+     "connective": false,
+     "corrects": [
+      "Operators report how often a sailing leaves"
+     ],
+     "draft": "Sailings grew from 21,480 in 2022 to 24,905 in 2023 [C4]. DockAid says “71% of attempted crossings succeed” [C5]. More sailings is not the same as more sailings that leave."
+    },
+    {
+     "id": "B5",
+     "function": "what to watch",
+     "says": "",
+     "reader_questions": [],
+     "claims": [
+      "C6",
+      "C99"
+     ],
+     "connective": false,
+     "corrects": [],
+     "figure": "missing-figure",
+     "draft": "No public regional dataset of measured punctuality exists as of August 2026 [C6]. Watch for the 2026 survey wave, about twelve percent [A27]. The constructor of the dataset is unknown [C6]. ⛴️ Café owners report 3 thousand visits [C7]."
+    }
+   ],
+   "manuscript": {
+    "version": 2,
+    "text_sha": "0000000000000000000000000000000000000000000000000000000000000000",
+    "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "at": "2026-08-10T00:00:00.000Z",
+    "by": "human:reporter"
+   }
+  },
+  {
+   "id": "P2",
+   "audience": "AU2",
+   "form": "answer",
+   "title": "  ",
+   "state": "accepted",
+   "beats": [
+    {
+     "id": "B1",
+     "function": "basis",
+     "says": "The rule.",
+     "reader_questions": [
+      "RQ5"
+     ],
+     "claims": [
+      "C3"
+     ],
+     "connective": false,
+     "corrects": [],
+     "draft": "Subsidised berths must average greater than 97% availability [C3]."
+    },
+    {
+     "id": "B2",
+     "function": "answer",
+     "says": "Yes.",
+     "reader_questions": [],
+     "claims": [
+      "C3"
+     ],
+     "connective": false,
+     "corrects": [],
+     "draft": "Yes [C3]."
+    }
+   ],
+   "definitions": [],
+   "unknowns": [],
+   "findings": [
+    {
+     "key": "structure:no-says:-:x",
+     "ruling": "dismissed",
+     "by": "human:editor",
+     "at": "2026-08-11T00:00:00.000Z"
+    }
+   ],
+   "signoff": {
+    "by": "human:editor",
+    "at": "2026-08-12T00:00:00.000Z",
+    "version": 1,
+    "sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1071 @@
+{
+ "schema": "flip-snapshot/1",
+ "generated": "2026-11-18T18:00:00Z",
+ "root": "<desk>/school-budget-options",
+ "notebook": {
+  "slug": "school-budget-options",
+  "uid": "nb-school02",
+  "title": "What options does the North Alder Fenwick School District have for funding over the next couple of years, and what else must it plan for over the next three to five years?",
+  "kind": "research-review",
+  "status": "active",
+  "created": "2026-11-18",
+  "updated": "2026-11-18",
+  "visibility": "internal",
+  "workflow": null,
+  "idle_days": 0,
+  "draft_versions": [],
+  "question_plan": null
+ },
+ "sources": [
+  {
+   "id": "A1",
+   "title": "www.nafsd.example/budget",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.nafsd.example/budget",
+   "local": "sources/raw/A1/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a1.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "8ccf610c064104b4cb4a8b38ee23ea6507a78c9b6746903998eef9c77c5f36c4",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "title": "education.westmark.example/aid/fy2027",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://education.westmark.example/aid/fy2027",
+   "local": "sources/raw/A4/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "state aid table by district",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a4.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "7021312a28f3b063e52f923b67500985830f9f54678538dc971303881a42ac35",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A4.txt",
+   "cited_by": [
+    "C1"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A8",
+   "title": "www.nwsba.example/school-finance-101",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.nwsba.example/school-finance-101",
+   "local": "sources/raw/A8/capture.html",
+   "status": "recorded",
+   "grade": "?",
+   "grade_reason": "",
+   "capture_fidelity": "thin",
+   "independence": null,
+   "freshness": null,
+   "support": null,
+   "notes": "",
+   "path": "references/a8.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "898d29af377d85422dfea1e8776de7e8c873bbbb512dc702e1132a676af57fff",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "record-only",
+    "status": null,
+    "mime": null
+   },
+   "text": null,
+   "cited_by": [],
+   "read_by": []
+  },
+  {
+   "id": "A9",
+   "title": "www.nafsd.example/files/user-friendly-budget-2026-27.pdf",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.nafsd.example/files/user-friendly-budget-2026-27.pdf",
+   "local": "sources/raw/A9/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "District budget summary generated May 12 2026"
+   },
+   "notes": "",
+   "path": "references/a9.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "1d9626dfe16e1469d11590b882a9c518f7f70a199f37a6fcfce2eab17c61a70f",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A9.txt",
+   "cited_by": [
+    "C2",
+    "C3",
+    "C4",
+    "C14"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    },
+    {
+     "actor": "human:reporter",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A10",
+   "title": "education.westmark.example/reports/funding-options",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://education.westmark.example/reports/funding-options",
+   "local": "sources/raw/A10/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "state policy report",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a10.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "1783b4bb06ee195ad83de376e9794f1f9ef64781274be11bdb105f011a3adaae",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A10.txt",
+   "cited_by": [
+    "C5"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A20",
+   "title": "www.nafsd.example/board/recap-october-2026",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.nafsd.example/board/recap-october-2026",
+   "local": "sources/raw/A20/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a20.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "1cbc3a7265984be84ce9df19e23bf5192fa185866a4c1eb43d0fb36fb4f75e50",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A20.txt",
+   "cited_by": [
+    "C9"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A24",
+   "title": "www.nafsd.example/board/levy-review",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.nafsd.example/board/levy-review",
+   "local": "sources/raw/A24/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a24.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "0d8cd91510058161c5148fe9cb5594df5363306b1ca1d8884bc47e0357457b06",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A24.txt",
+   "cited_by": [
+    "C7"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A25",
+   "title": "www.nafsd.example/benefits/2027",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.nafsd.example/benefits/2027",
+   "local": "sources/raw/A25/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a25.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "5b38a606739e5de5e339c09346de36a7252a24e35afe7c6437c36acf7c74e53f",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A25.txt",
+   "cited_by": [
+    "C8"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A26",
+   "title": "education.westmark.example/budget/manual-fy27",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://education.westmark.example/budget/manual-fy27",
+   "local": "sources/raw/A26/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "state budget manual",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a26.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "baada906bd3765dcb445970c6cb897ade78998e7ec42489dcb23ab2a2e3c281a",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A26.txt",
+   "cited_by": [
+    "C6",
+    "C10"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A32",
+   "title": "audits.westmark.example/nafsd-2025",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://audits.westmark.example/nafsd-2025",
+   "local": "sources/raw/A32/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "audited financial report",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/a32.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "bfbabd24cd46b4b6337c70c1d8262474d6d5c1d0b290215e6e05ec9991f31ed3",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A32.txt",
+   "cited_by": [
+    "C13"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A36",
+   "title": "minutes.nafsd.example/files/2026-05-05-special-meeting.pdf",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://minutes.nafsd.example/files/2026-05-05-special-meeting.pdf",
+   "local": "sources/raw/A36/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Minutes of the May 5 meeting"
+   },
+   "notes": "",
+   "path": "references/a36.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "51db06e3684cb0a2c629f7a34e2de639892f0161dee78d97d22d2bc36ec2e405",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A36.txt",
+   "cited_by": [
+    "C11",
+    "C12"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A39",
+   "title": "minutes.nafsd.example/files/4964-finance.pdf",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://minutes.nafsd.example/files/4964-finance.pdf",
+   "local": "sources/raw/A39/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Finance resolutions of the May 5 meeting"
+   },
+   "notes": "",
+   "path": "references/a39.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "6f79eb465a802ab407d75125051669ac9c61dd1a04c2c7e585d5564f91630b49",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A39.txt",
+   "cited_by": [
+    "C11",
+    "C12"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A40",
+   "title": "www.nafsd.example/archive/40",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.nafsd.example/archive/40",
+   "local": "sources/raw/A40/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a40.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "70c3ef28cb85301c5320bedfba9831483de14dea8c852a2fa36dda4cfb7bfd40",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A41",
+   "title": "www.nafsd.example/archive/41",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.nafsd.example/archive/41",
+   "local": "sources/raw/A41/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a41.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "6860d288e878ebf7ee1dd8a4ec0d87e69ae63c34455b4ec961f0b4401cfdfec3",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "NWDOE FY2027 district aid table lists North Alder-Fenwick aid of $3,418,905 versus $3,225,380 in FY2026, an increase of $193,525 (6.00%); the table excludes debt service aid.",
+   "summary": "NWDOE FY2027 district aid table lists North Alder-Fenwick aid of $3,418,905 versus $3,225,380 in FY2026, an increase of $193,525 (6.00%); the table excludes de…",
+   "status": "verified",
+   "load_bearing": false,
+   "sources": [
+    "A4"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A4",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 1,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nwdoe-fy2027-district-aid-table-lists-north-alder.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C2",
+   "text": "NAFSD published May 12 2026 user friendly budget lists FY2026-27 proposed general fund spending of $52,604,185, a $44,118,230 operating tax levy and $3,207,415 of budgeted operating fund balance.",
+   "summary": "NAFSD published May 12 2026 user friendly budget lists FY2026-27 proposed general fund spending of $52,604,185, a $44,118,230 operating tax levy and $3,207,415…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A9"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A9",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nafsd-published-may-12-2026-user-friendly-budget.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C3",
+   "text": "NAFSD May 12 2026 budget projects unrestricted general operating balance falling from $2,416,870 on June 30 2026 to $1,138,245 on June 30 2027, and the line labeled Legal Reserve falling from $1,874,560 to zero; these are estimates, not audited outcomes.",
+   "summary": "NAFSD May 12 2026 budget projects unrestricted general operating balance falling from $2,416,870 on June 30 2026 to $1,138,245 on June 30 2027, and the line la…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A9"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A9",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nafsd-may-12-2026-budget-projects-unrestricted-general.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C4",
+   "text": "NAFSD published FY27 plan raises employee benefits from $6,914,330 in the FY26 revised budget to $8,702,615, while total operating spending rises from $51,377,940 to $52,604,185.",
+   "summary": "NAFSD published FY27 plan raises employee benefits from $6,914,330 in the FY26 revised budget to $8,702,615, while total operating spending rises from $51,377,…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A9"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A9",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nafsd-published-fy27-plan-raises-employee-benefits-from.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C5",
+   "text": "NWDOE policy report identifies changes to wealth measures, actual special education enrollment, annual aid limits and levy flexibility as options generally requiring a change in the law; the report is a menu rather than evidence of enactment.",
+   "summary": "NWDOE policy report identifies changes to wealth measures, actual special education enrollment, annual aid limits and levy flexibility as options generally req…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A10"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A10",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 1,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nwdoe-policy-report-identifies-changes-to-wealth-measures.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C6",
+   "text": "NWDOE FY27 guidance allows a 2% levy growth base plus eligible statutory adjustments and qualifying unused banked cap carried for three succeeding budget years; district-specific amounts require worksheets and approval.",
+   "summary": "NWDOE FY27 guidance allows a 2% levy growth base plus eligible statutory adjustments and qualifying unused banked cap carried for three succeeding budget years…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A26"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A26",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 1,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nwdoe-fy27-guidance-allows-a-2-levy-growth.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C7",
+   "text": "NAFSD says its Board of Levy Review approves the school budget tax levy and comprises three representatives from each municipality and two Board of Education members.",
+   "summary": "NAFSD says its Board of Levy Review approves the school budget tax levy and comprises three representatives from each municipality and two Board of Education m…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A24"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A24",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nafsd-says-its-board-of-levy-review-approves.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C8",
+   "text": "NAFSD announces a plan-year 2027 transition to a new medical plan and a new prescription plan; the captured overview does not quantify savings.",
+   "summary": "NAFSD announces a plan-year 2027 transition to a new medical plan and a new prescription plan; the captured overview does not quantify savings.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A25"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A25",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nafsd-announces-a-plan-year-2027-transition-to.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C9",
+   "text": "NAFSD October 2026 board recap reports emergency HVAC work after a two-day FHS closure, a solar power purchase agreement under its energy savings program, transportation-cost review and preparations for union negotiations.",
+   "summary": "NAFSD October 2026 board recap reports emergency HVAC work after a two-day FHS closure, a solar power purchase agreement under its energy savings program, tran…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A20"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A20",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nafsd-october-2026-board-recap-reports-emergency-hvac.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C10",
+   "text": "NWDOE FY27 manual defines Legal Reserve as legally restricted general fund surplus, including audited excess surplus or unspent restricted appropriations; the label does not by itself identify a litigation reserve.",
+   "summary": "NWDOE FY27 manual defines Legal Reserve as legally restricted general fund surplus, including audited excess surplus or unspent restricted appropriations; the…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A26"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A26",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 1,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nwdoe-fy27-manual-defines-legal-reserve-as-legally.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C11",
+   "text": "NAFSD Board of Education adopted its final FY2026-27 budget on May 5 2026 by a seven-to-zero vote: general fund $52,604,185, special revenue $4,105,320 and debt service $3,987,450; combined appropriations $60,696,955.",
+   "summary": "NAFSD Board of Education adopted its final FY2026-27 budget on May 5 2026 by a seven-to-zero vote: general fund $52,604,185, special revenue $4,105,320 and deb…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A36",
+    "A39"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A36",
+     "role": "evidence"
+    },
+    {
+     "ref": "A39",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nafsd-board-of-education-adopted-its-final-fy2026.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C12",
+   "text": "The May 5 FY27 adoption resolution sets general fund tax levy at $44,118,230 and debt service tax levy at $3,102,775, totaling $47,221,005; it authorizes applications for a $12,480 enrollment adjustment and $1,644,310 health care cost adjustment.",
+   "summary": "The May 5 FY27 adoption resolution sets general fund tax levy at $44,118,230 and debt service tax levy at $3,102,775, totaling $47,221,005; it authorizes appli…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A36",
+    "A39"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A36",
+     "role": "evidence"
+    },
+    {
+     "ref": "A39",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/the-may-5-fy27-adoption-resolution-sets-general.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C13",
+   "text": "NAFSD FY2025 audited financial report identifies $1,874,560 as restricted excess surplus that must be appropriated for tax relief in the FY2026-27 budget, rather than discretionary litigation reserves.",
+   "summary": "NAFSD FY2025 audited financial report identifies $1,874,560 as restricted excess surplus that must be appropriated for tax relief in the FY2026-27 budget, rath…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A32"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A32",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 1,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/nafsd-fy2025-audited-financial-report-identifies-1-874.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C14",
+   "text": "Across all 30 general fund categories in NAFSD May 12 2026 user friendly budget, FY27 minus FY26 revised appropriations total +$1,226,245; employee benefits account for +$1,788,285, while all remaining categories net to -$562,040. These are budget comparisons, not realized savings.",
+   "summary": "Across all 30 general fund categories in NAFSD May 12 2026 user friendly budget, FY27 minus FY26 revised appropriations total +$1,226,245; employee benefits ac…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A9"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A9",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": "Computed from the account lines; both year totals reconcile.",
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/across-all-30-general-fund-categories-in-nafsd.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "text": "What options does the North Alder Fenwick School District have for funding over the next couple of years, and what else must it plan for over the next three to five years?",
+   "reporting": [],
+   "status": "open",
+   "status_note": null,
+   "closed_reason": null,
+   "answered_at": null,
+   "path": "questions/q1.md",
+   "by": "human:reporter",
+   "at": "2026-11-18T08:00:00Z",
+   "review_by": null,
+   "reopen_when": [],
+   "resolves_via": [],
+   "formulations": [],
+   "evidence": [
+    {
+     "anchor": "32315a37c78e43c8577d4c03",
+     "date": "2026-11-18",
+     "text": "The aid table lists $3,418,905, up 6%. One year's rise says nothing about the next.",
+     "answers": null,
+     "zero_yield": null,
+     "sources": [
+      "A4"
+     ]
+    },
+    {
+     "anchor": "3052c884ae7754bc51778ea6",
+     "date": "2026-11-18",
+     "text": "The budget summary was generated May 12 2026.",
+     "answers": null,
+     "zero_yield": null,
+     "sources": [
+      "A9"
+     ]
+    }
+   ],
+   "answer": null,
+   "answer_revisions": []
+  }
+ ],
+ "decisions": [],
+ "commissions": [],
+ "passed": [],
+ "leads": []
+}

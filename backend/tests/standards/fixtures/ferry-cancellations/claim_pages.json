@@ -1,0 +1,12 @@
+{
+ "C6": {
+  "absence": {
+   "surfaces": [
+    "crossings.westmark.example (data pages)",
+    "ports.westmark.example (register and trends)",
+    "general web search, queries recorded on Q1"
+   ],
+   "scope": "named_surfaces"
+  }
+ }
+}

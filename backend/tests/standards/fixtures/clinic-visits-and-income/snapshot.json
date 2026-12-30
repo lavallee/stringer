@@ -1,0 +1,1072 @@
+{
+ "schema": "flip-snapshot/1",
+ "generated": "2026-11-18T18:00:00Z",
+ "root": "<desk>/clinic-visits-and-income",
+ "notebook": {
+  "slug": "clinic-visits-and-income",
+  "uid": "nb-e5dc8bf0",
+  "title": "Which areas depart furthest from the link between household income and clinic visits, and are they exposed to heavy traffic?",
+  "kind": "data-investigation",
+  "status": "active",
+  "created": "2026-11-18",
+  "updated": "2026-11-18",
+  "visibility": "internal",
+  "workflow": null,
+  "idle_days": 0,
+  "draft_versions": [],
+  "question_plan": null
+ },
+ "sources": [
+  {
+   "id": "A1",
+   "title": "health.westmark.example/survey/methods",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://health.westmark.example/survey/methods",
+   "local": "sources/raw/A1/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "survey office's own methods page"
+   },
+   "notes": "",
+   "path": "references/a1.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "eb238cf82a3f6cf4dd5b5d6276ecba06fd0fe0280ac49815d5fb69df038deee5",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A1.txt",
+   "cited_by": [
+    "C1"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A2",
+   "title": "health.westmark.example/survey",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://health.westmark.example/survey",
+   "local": "sources/raw/A2/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "landing page"
+   },
+   "notes": "",
+   "path": "references/a2.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "19d0858d25d01cf8c3f967d155ce977fc1b0faeefe3f9434bbf042dea2ed4fff",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A18",
+   "title": "directory.example/areas",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://directory.example/areas",
+   "local": "sources/raw/A18/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "synthesis",
+    "method": "secondary directory of area names",
+    "base_defined": false
+   },
+   "notes": "",
+   "path": "references/a18.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "69befcb6ce64cb6d17856d7e9e82f70ea0b4cda4e1a5063fa70956f44c4738ec",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A18.txt",
+   "cited_by": [
+    "C7"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "F2",
+   "title": "data.westmark.example/clinic-visits.json",
+   "description": "web source",
+   "kind": "dataset",
+   "url": "https://data.westmark.example/clinic-visits.json",
+   "local": "sources/raw/F2/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "measured",
+    "method": "survey office estimates by area",
+    "vintage": "2025",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/f2.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "8dd775e8fd0e76af2e18d96af887a82ce7f48608d4a9b5001a09824bdb26551b",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [
+    "C2",
+    "C4",
+    "C6",
+    "C8"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "F12",
+   "title": "data.westmark.example/income.csv",
+   "description": "web source",
+   "kind": "dataset",
+   "url": "https://data.westmark.example/income.csv",
+   "local": "sources/raw/F12/capture.html",
+   "status": "captured",
+   "grade": "B",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "survey",
+    "method": "household income survey",
+    "vintage": "2025",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/f12.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "1aa6ad3ad069b36a8342ba983b8e26574052715a3051a40c8fd2b435abac5783",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [
+    "C3",
+    "C8",
+    "C10"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "F13",
+   "title": "data.westmark.example/age.csv",
+   "description": "web source",
+   "kind": "dataset",
+   "url": "https://data.westmark.example/age.csv",
+   "local": "sources/raw/F13/capture.html",
+   "status": "captured",
+   "grade": "B",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "survey",
+    "method": "age profile by area",
+    "vintage": "2025",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/f13.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "da916483c601669b07c9ba744a550e4bee77b438e9dc4f6cdabfa8546e7c8def",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [
+    "C8"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "F14",
+   "title": "data.westmark.example/cohort.csv",
+   "description": "web source",
+   "kind": "dataset",
+   "url": "https://data.westmark.example/cohort.csv",
+   "local": "sources/raw/F14/capture.html",
+   "status": "captured",
+   "grade": "B",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "synthesis",
+    "method": "joined table built in this notebook",
+    "vintage": "2025",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/f14.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "5967ae8d16147b7e3444f77f180346b34b3fa7089ad20f12832d2ff10349366c",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [
+    "C4",
+    "C6"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "F15",
+   "title": "data.westmark.example/model.json",
+   "description": "web source",
+   "kind": "dataset",
+   "url": "https://data.westmark.example/model.json",
+   "local": "sources/raw/F15/capture.html",
+   "status": "captured",
+   "grade": "B",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "synthesis",
+    "method": "fitted model built in this notebook",
+    "vintage": "2025",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/f15.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "98dae17adb18bf93fac0122a45389b720943cbf2b0abb7466ae8fcfdbd50832e",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [
+    "C11"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "F16",
+   "title": "data.westmark.example/traffic.csv",
+   "description": "web source",
+   "kind": "dataset",
+   "url": "https://data.westmark.example/traffic.csv",
+   "local": "sources/raw/F16/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "measured",
+    "method": "road traffic by area",
+    "vintage": "2025",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/f16.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "204c644545ecf91f58dc1b954b9f94298ccae4a233dbb002e7354ef3a3c25ffb",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [
+    "C3",
+    "C5",
+    "C9"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "F19",
+   "title": "data.westmark.example/crosswalk.csv",
+   "description": "web source",
+   "kind": "dataset",
+   "url": "https://data.westmark.example/crosswalk.csv",
+   "local": "sources/raw/F19/capture.html",
+   "status": "captured",
+   "grade": "B",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "synthesis",
+    "method": "area crosswalk built in this notebook",
+    "vintage": "2025",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/f19.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "b9642f0e9a838908fcbb29ec1b541dd88882ef0fa42bae1ad4ca7e48a81bed1a",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [
+    "C3",
+    "C4",
+    "C5"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "F20",
+   "title": "data.westmark.example/screen.csv",
+   "description": "web source",
+   "kind": "dataset",
+   "url": "https://data.westmark.example/screen.csv",
+   "local": "sources/raw/F20/capture.html",
+   "status": "captured",
+   "grade": "B",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "synthesis",
+    "method": "screening table built in this notebook",
+    "vintage": "2025",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/f20.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "15a0d7ed2da7c7af30250e74358392f1311c3712443701ee4cf1b43f71b0726c",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "F22",
+   "title": "data.westmark.example/method.json",
+   "description": "web source",
+   "kind": "dataset",
+   "url": "https://data.westmark.example/method.json",
+   "local": "sources/raw/F22/capture.html",
+   "status": "captured",
+   "grade": "B",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "synthesis",
+    "method": "method note built in this notebook",
+    "vintage": "2025",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/f22.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "d793c4b1023c7e1b1977139b542b80c9601c2fa79976d00f2605f635be96e655",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [
+    "C11"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "F28",
+   "title": "journal.example/2007/roadside",
+   "description": "web source",
+   "kind": "paper",
+   "url": "https://journal.example/2007/roadside",
+   "local": "sources/raw/F28/capture.html",
+   "status": "captured",
+   "grade": "A",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "measured",
+    "method": "abstract of the primary study",
+    "base_defined": true
+   },
+   "notes": "",
+   "path": "references/f28.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-18T09:00:00Z",
+    "sha256": "55cf240e9aa742ae027583d132813a7d5933451c8458672eb12debc47314067d",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [
+    "C12"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-18T09:05:00Z"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The Westmark health survey office documents that it uses a regression model for clinic-visit estimates by area, with models that may include district poverty as well as age.",
+   "summary": "The Westmark health survey office documents that it uses a regression model for clinic-visit estimates by area, with models that may include district poverty a…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A1"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A1",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/the-westmark-health-survey-office-documents-that-it.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C2",
+   "text": "The captured clinic-visit slice for areas 00400 through 00899 contains 9640 records across 241 areas and 40 measures.",
+   "summary": "The captured clinic-visit slice for areas 00400 through 00899 contains 9640 records across 241 areas and 40 measures.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "F2"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "F2",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": "Descriptive audit of the held file.",
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/the-captured-clinic-visit-slice-for-areas-00400.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C3",
+   "text": "In the 212-area cohort, income has little monotonic association with road traffic: Spearman -0.041 for daily vehicles and +0.083 for heavy vehicles.",
+   "summary": "In the 212-area cohort, income has little monotonic association with road traffic: Spearman -0.041 for daily vehicles and +0.083 for heavy vehicles.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "F20",
+    "F19",
+    "F12",
+    "F16"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "F20",
+     "role": "evidence"
+    },
+    {
+     "ref": "F19",
+     "role": "evidence"
+    },
+    {
+     "ref": "F12",
+     "role": "evidence"
+    },
+    {
+     "ref": "F16",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 3,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": "Computed exploratory association; not proof of no relationship.",
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/in-the-212-area-cohort-income-has-little.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C4",
+   "text": "Under the stated screening rule, areas 00417 and 00410 combine top-quartile traffic with positive visit residuals; visit rates are 9.4% and 9.5%, about 1.12 and 1.05 percentage points above the model.",
+   "summary": "Under the stated screening rule, areas 00417 and 00410 combine top-quartile traffic with positive visit residuals; visit rates are 9.4% and 9.5%, about 1.12 an…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "F20",
+    "F14",
+    "F19",
+    "F2"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "F20",
+     "role": "evidence"
+    },
+    {
+     "ref": "F14",
+     "role": "evidence"
+    },
+    {
+     "ref": "F19",
+     "role": "evidence"
+    },
+    {
+     "ref": "F2",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 4,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": "Rankings exploratory; computed from the joined table.",
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/under-the-stated-screening-rule-areas-00417-and.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C5",
+   "text": "Among well-off areas, 00430, 00411 and 00402 lead the traffic residuals; their traffic estimates are at the 99.2nd, 98.7th and 98.1st percentiles of the cohort.",
+   "summary": "Among well-off areas, 00430, 00411 and 00402 lead the traffic residuals; their traffic estimates are at the 99.2nd, 98.7th and 98.1st percentiles of the cohort.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "F20",
+    "F19",
+    "F16"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "F20",
+     "role": "evidence"
+    },
+    {
+     "ref": "F19",
+     "role": "evidence"
+    },
+    {
+     "ref": "F16",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 3,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": "Computed percentiles of included areas.",
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/among-well-off-areas-00430-00411-and-00402.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C6",
+   "text": "Area 00432 has a modeled visit prevalence of 10.8%, about 3.41 percentage points above the primary fit; the residual remains positive across six model specifications.",
+   "summary": "Area 00432 has a modeled visit prevalence of 10.8%, about 3.41 percentage points above the primary fit; the residual remains positive across six model specific…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "F20",
+    "F14",
+    "F2"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "F20",
+     "role": "evidence"
+    },
+    {
+     "ref": "F14",
+     "role": "evidence"
+    },
+    {
+     "ref": "F2",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 4,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": "Computed point estimates and model residuals.",
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/area-00432-has-a-modeled-visit-prevalence-of.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C7",
+   "text": "The captured area directory labels 00417 North Alder, 00410 Fenwick, 00432 Calder Heights and 00430 Porthaven.",
+   "summary": "The captured area directory labels 00417 North Alder, 00410 Fenwick, 00432 Calder Heights and 00430 Porthaven.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A18"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A18",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": "Labels from a secondary directory.",
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/the-captured-area-directory-labels-00417-north-alder.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C8",
+   "text": "Under the lower-income screen, areas 00406 and 00407 fall below income-and-age predictions in all 12 model specifications, with a mean standardized residual of -1.37.",
+   "summary": "Under the lower-income screen, areas 00406 and 00407 fall below income-and-age predictions in all 12 model specifications, with a mean standardized residual of…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "F2",
+    "F12",
+    "F13"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "F2",
+     "role": "evidence"
+    },
+    {
+     "ref": "F12",
+     "role": "evidence"
+    },
+    {
+     "ref": "F13",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 2,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": "Computed ranking; not a validated index.",
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/under-the-lower-income-screen-areas-00406-and.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C9",
+   "text": "The captured traffic file lists daily vehicles for each area and leaves 3 areas blank.",
+   "summary": "The captured traffic file lists daily vehicles for each area and leaves 3 areas blank.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "F16"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "F16",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/the-captured-traffic-file-lists-daily-vehicles-for.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C10",
+   "text": "The captured income file reports a median household income of 141350 in North Alder and 126905 in Fenwick.",
+   "summary": "The captured income file reports a median household income of 141350 in North Alder and 126905 in Fenwick.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "F12"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "F12",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/the-captured-income-file-reports-a-median-household.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C11",
+   "text": "This notebook analysis has not estimated traffic-visits associations: the visit models use income and age, and the traffic models compare vehicles with income.",
+   "summary": "This notebook analysis has not estimated traffic-visits associations: the visit models use income and age, and the traffic models compare vehicles with income.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "F15",
+    "F22"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "F15",
+     "role": "evidence"
+    },
+    {
+     "ref": "F22",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": "Method clarification.",
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/this-notebook-analysis-has-not-estimated-traffic-visits.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  },
+  {
+   "id": "C12",
+   "text": "The captured roadside study abstract describes a crossover trial of 60 adults, in which walking beside a busy road produced a greater short-term fall in lung function than walking in a park.",
+   "summary": "The captured roadside study abstract describes a crossover trial of 60 adults, in which walking beside a busy road produced a greater short-term fall in lung f…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "F28"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "F28",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 1,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/the-captured-roadside-study-abstract-describes-a-crossover.md",
+   "by": "agent:codex",
+   "at": "2026-11-18T10:00:00Z"
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "text": "Which areas depart furthest from the link between household income and clinic visits, and are they exposed to heavy traffic?",
+   "reporting": [],
+   "status": "open",
+   "status_note": null,
+   "closed_reason": null,
+   "answered_at": null,
+   "path": "questions/q1.md",
+   "by": "human:reporter",
+   "at": "2026-11-18T08:00:00Z",
+   "review_by": null,
+   "reopen_when": [],
+   "resolves_via": [],
+   "formulations": [],
+   "evidence": [
+    {
+     "anchor": "85d911e8037ccf3397c9c782",
+     "date": "2026-11-18",
+     "text": "The slice holds 9640 records across 241 areas.",
+     "answers": null,
+     "zero_yield": null,
+     "sources": [
+      "F2"
+     ]
+    },
+    {
+     "anchor": "1b5c88fe11c4304ea06ee229",
+     "date": "2026-11-18",
+     "text": "Income barely tracks traffic: Spearman -0.041.",
+     "answers": null,
+     "zero_yield": null,
+     "sources": [
+      "F20",
+      "F16"
+     ]
+    }
+   ],
+   "answer": null,
+   "answer_revisions": []
+  }
+ ],
+ "decisions": [],
+ "commissions": [],
+ "passed": [],
+ "leads": [
+  {
+   "url": "https://health.westmark.example/map",
+   "title": "Survey map",
+   "snippet": "An interactive map of the estimates.",
+   "query": "westmark clinic visits by area",
+   "note": null,
+   "ts": "2026-11-18T03:04:02Z",
+   "actor": "agent:codex",
+   "state": "open",
+   "source_id": null,
+   "reason": null
+  }
+ ]
+}

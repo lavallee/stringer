@@ -1,0 +1,22 @@
+services:
+  stringer:
+    build: .
+    ports:
+      # This machine only: with no sign-in, whoever reaches the port is the owner.
+      - "127.0.0.1:${STRINGER_PORT:-8896}:8896"
+    volumes:
+      - stringer-data:/data
+    environment:
+      # Local single-user mode by default. Set STRINGER_ADMIN_MODE="" and pass --signin for a shared desk.
+      STRINGER_ADMIN_MODE: ${STRINGER_ADMIN_MODE:-dev}
+      # Optional one-shot AI backends (set whichever you use):
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_BASE_URL: ${OPENAI_BASE_URL:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      STRINGER_LLM_PROVIDER: ${STRINGER_LLM_PROVIDER:-}
+      STRINGER_LLM_MODEL: ${STRINGER_LLM_MODEL:-}
+      STRINGER_LLM_WORKLOAD_HEADER: ${STRINGER_LLM_WORKLOAD_HEADER:-X-Somm-Workload}
+      OLLAMA_HOST: ${OLLAMA_HOST:-}
+
+volumes:
+  stringer-data:

@@ -1,0 +1,63 @@
+[project]
+name = "stringer"
+version = "0.1.0"
+description = "A reporter's workbench over flip notebooks"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [{ name = "Marc Lavallee" }]
+keywords = ["journalism", "reporting", "research", "fact-checking", "flip"]
+requires-python = ">=3.11"
+dependencies = ["wheelhouse", "uvicorn>=0.30", "watchfiles>=0.24"]
+
+[project.scripts]
+stringer = "stringer.cli:main"
+
+[project.urls]
+Repository = "https://github.com/lavallee/stringer"
+Issues = "https://github.com/lavallee/stringer/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.24", "httpx>=0.27", "ruff>=0.6"]
+somm = ["somm; python_version >= '3.12'"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["backend/stringer"]
+
+[tool.uv.sources]
+wheelhouse = { git = "https://github.com/lavallee/wheelhouse", subdirectory = "python", rev = "v0.1.0" }
+
+[tool.pytest.ini_options]
+testpaths = ["backend"]
+pythonpath = ["backend"]
+asyncio_mode = "auto"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 180
+
+[tool.ruff.lint]
+# Named explicitly, so a new ruff does not change what CI checks: pyflakes, syntax, imports,
+# upgrades, bugbear, async misuse, ruff's own, and broad catches that must say why.
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "ASYNC", "RUF", "PIE", "C4", "BLE", "PLR0124", "PLW1510"]
+# Typographic quotes and dashes are the house style in prose; a timeout argument is the API;
+# reading a small local file in a handler is not worth a thread hop.
+ignore = ["RUF001", "RUF002", "RUF003", "ASYNC109", "ASYNC230", "ASYNC240", "B905"]
+
+[tool.ruff.lint.per-file-ignores]
+# These modules are held to recorded outputs of a first version in JavaScript
+# (backend/stringer/logic/README.md), so they are not reformatted to suit the linter. Ignored there only, and only these families:
+#   PLR0124  x != x is how they test for NaN, as the JavaScript does
+#   B023     closures over a loop variable, kept where the JavaScript closes over its `let`
+#   BLE      broad catches, where the JavaScript catches everything and goes on
+#   PLW1510  subprocess.run without check=, where the original reads the exit code itself
+#   I UP RUF C4 PIE  style rewrites (import order, typing imports, dict(), sorted __all__)
+# pyflakes (F) and syntax (E) still apply.
+"backend/stringer/logic/{audiences,board,claim_review,data,figures,figure_stats,_jscompat,js_compat,outline,package,roles,signals,standing_evidence,story_map,story}.py" = [
+  "PLR0124", "B023", "BLE", "PLW1510", "I", "UP", "RUF", "C4", "PIE"]
+"backend/stringer/package/{__init__,_js,build,charts,cli,collect,html,pinned,pins,records,reproduce,svg,tables}.py" = [
+  "PLR0124", "B023", "BLE", "PLW1510", "I", "UP", "RUF", "C4", "PIE"]

@@ -1,0 +1,46 @@
+{
+ "schema": "flip-snapshot/1",
+ "generated": "2026-08-15T18:00:00Z",
+ "root": "<desk>/library-opening-hours",
+ "notebook": {
+  "slug": "library-opening-hours",
+  "uid": "nb-07edfd65",
+  "title": "What does research say about longer library opening hours?",
+  "kind": "lit-review",
+  "status": "active",
+  "created": "2026-08-15",
+  "updated": "2026-08-15",
+  "visibility": "internal",
+  "workflow": null,
+  "idle_days": 0,
+  "draft_versions": [],
+  "question_plan": null
+ },
+ "sources": [],
+ "claims": [],
+ "questions": [
+  {
+   "id": "Q1",
+   "text": "Do longer library opening hours raise visits?",
+   "reporting": [],
+   "status": "open",
+   "status_note": null,
+   "closed_reason": null,
+   "answered_at": null,
+   "path": "questions/q1.md",
+   "by": "human:reporter",
+   "at": "2026-08-15T08:00:00Z",
+   "review_by": null,
+   "reopen_when": [],
+   "resolves_via": [],
+   "formulations": [],
+   "evidence": [],
+   "answer": null,
+   "answer_revisions": []
+  }
+ ],
+ "decisions": [],
+ "commissions": [],
+ "passed": [],
+ "leads": []
+}

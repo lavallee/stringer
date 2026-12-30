@@ -1,0 +1,87 @@
+{
+ "schema": "flip-snapshot/1",
+ "generated": "2026-08-14T18:00:00Z",
+ "root": "<desk>/ferry-fares",
+ "notebook": {
+  "slug": "ferry-fares",
+  "uid": "nb-f797f1dd",
+  "title": "Which ferry fares rose fastest in 2026?",
+  "kind": "pursuit",
+  "status": "active",
+  "created": "2026-08-14",
+  "updated": "2026-08-14",
+  "visibility": "internal",
+  "workflow": null,
+  "idle_days": 0,
+  "draft_versions": [],
+  "question_plan": null
+ },
+ "sources": [
+  {
+   "id": "A2",
+   "title": "ports.westmark.example/fares",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://ports.westmark.example/fares",
+   "local": "sources/raw/A2/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "independent",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document",
+    "base_defined": false
+   },
+   "notes": "",
+   "path": "references/a2.md",
+   "by": "agent:codex",
+   "at": "2026-08-14T09:00:00Z",
+   "custody": {
+    "ts": "2026-08-14T09:00:00Z",
+    "sha256": "15e2268d79d852c7943c225f1693a194b8a447cd3e8c89960ebbb0d18887a2d0",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-08-14T09:05:00Z"
+    }
+   ]
+  }
+ ],
+ "claims": [],
+ "questions": [
+  {
+   "id": "Q1",
+   "text": "Which ferry fares rose fastest in 2026?",
+   "reporting": [],
+   "status": "open",
+   "status_note": null,
+   "closed_reason": null,
+   "answered_at": null,
+   "path": "questions/q1.md",
+   "by": "human:reporter",
+   "at": "2026-08-14T08:00:00Z",
+   "review_by": null,
+   "reopen_when": [],
+   "resolves_via": [],
+   "formulations": [],
+   "evidence": [],
+   "answer": null,
+   "answer_revisions": []
+  }
+ ],
+ "decisions": [],
+ "commissions": [],
+ "passed": [],
+ "leads": []
+}

@@ -1,0 +1,630 @@
+{
+ "schema": "flip-snapshot/1",
+ "generated": "2026-11-19T18:00:00Z",
+ "root": "<desk>/transcription-tools",
+ "notebook": {
+  "slug": "transcription-tools",
+  "uid": "nb-9c9fb107",
+  "title": "What is the best way to run speech transcription on a small desktop computer?",
+  "kind": "pursuit",
+  "status": "active",
+  "created": "2026-11-19",
+  "updated": "2026-11-19",
+  "visibility": "internal",
+  "workflow": null,
+  "idle_days": 0,
+  "draft_versions": [],
+  "question_plan": null
+ },
+ "sources": [
+  {
+   "id": "A3",
+   "title": "github.com/example-lab/larkspur",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://github.com/example-lab/larkspur",
+   "local": "sources/raw/A3/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a3.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-19T09:00:00Z",
+    "sha256": "dc8fdf31077384c67be1c80988c818ceb3590925ef2a88c2ea9b96d83419d33b",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A3.txt",
+   "cited_by": [
+    "C1"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-19T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A4",
+   "title": "github.com/example-audio/wren",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://github.com/example-audio/wren",
+   "local": "sources/raw/A4/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a4.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-19T09:00:00Z",
+    "sha256": "4460e8d784d88122fe4ee5a5144d0f2ad787306ee1374f7bfd957dd11f08cd5d",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A4.txt",
+   "cited_by": [
+    "C2"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-19T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A5",
+   "title": "github.com/example-runtime/teasel",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://github.com/example-runtime/teasel",
+   "local": "sources/raw/A5/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a5.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-19T09:00:00Z",
+    "sha256": "f725b6975c72c7b343c4b07110b4fba7703511e609c0cb5d2fe39615bb426835",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A5.txt",
+   "cited_by": [
+    "C4"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-19T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A6",
+   "title": "www.fernmachines.example/desk-mini/specs",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://www.fernmachines.example/desk-mini/specs",
+   "local": "sources/raw/A6/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a6.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-19T09:00:00Z",
+    "sha256": "611080c07bc6ec0ca2cb9e6be0b6107315c9301a86637223b8849f2a75ff5e0b",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A6.txt",
+   "cited_by": [
+    "C3"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-19T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A7",
+   "title": "huggingface.co/example-community/sorrel-4b-4bit",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://huggingface.co/example-community/sorrel-4b-4bit",
+   "local": "sources/raw/A7/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a7.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-19T09:00:00Z",
+    "sha256": "c88927f422db4d318eb778e4c4f73eabad90b467ef11557fc9fa554cbcdf72b7",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A7.txt",
+   "cited_by": [
+    "C4"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-19T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A8",
+   "title": "github.com/example-audio/wren/blob/main/docs/server.md",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://github.com/example-audio/wren/blob/main/docs/server.md",
+   "local": "sources/raw/A8/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "official-record",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a8.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-19T09:00:00Z",
+    "sha256": "b514022403a7fb6b002f1b93a24e2b50944bcae01972d66da70d51da5f3bfae4",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A8.txt",
+   "cited_by": [
+    "C5"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-19T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A9",
+   "title": "huggingface.co/example-speech/plover-0.6b",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://huggingface.co/example-speech/plover-0.6b",
+   "local": "sources/raw/A9/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "measured",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a9.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-19T09:00:00Z",
+    "sha256": "7ec9f24020cb7814099be2d718296e22500e94669072cf38ea1dd80057f03cca",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A9.txt",
+   "cited_by": [
+    "C6"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-19T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A10",
+   "title": "github.com/example-bench/audio/blob/main/results.md",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://github.com/example-bench/audio/blob/main/results.md",
+   "local": "sources/raw/A10/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "measured",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a10.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-19T09:00:00Z",
+    "sha256": "fe062eae56565f5afdac0119597d70ffe3074387f6da0763565e834880f531b7",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": null,
+   "cited_by": [],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-19T09:05:00Z"
+    }
+   ]
+  },
+  {
+   "id": "A11",
+   "title": "huggingface.co/example-dev/dunlin-local",
+   "description": "web source",
+   "kind": "web",
+   "url": "https://huggingface.co/example-dev/dunlin-local",
+   "local": "sources/raw/A11/capture.html",
+   "status": "captured",
+   "grade": "C",
+   "grade_reason": "",
+   "capture_fidelity": "text-only",
+   "independence": "self-reported",
+   "freshness": "fresh",
+   "support": {
+    "basis": "measured",
+    "method": "Read the document"
+   },
+   "notes": "",
+   "path": "references/a11.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T09:00:00Z",
+   "custody": {
+    "ts": "2026-11-19T09:00:00Z",
+    "sha256": "e21df3ef27aa98ce06de92db1dc1ccaa910d892cc8d084ba2ec609fe08346493",
+    "bytes": 4096,
+    "tool": "builtin:http",
+    "strategy": "http-get",
+    "status": "success",
+    "mime": "text/html"
+   },
+   "text": "sources/text/A11.txt",
+   "cited_by": [
+    "C7"
+   ],
+   "read_by": [
+    {
+     "actor": "agent:codex",
+     "ts": "2026-11-19T09:05:00Z"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The Larkspur project documents a desktop implementation with 4-bit and 8-bit weights, reports testing on a laptop, and recommends the web page for echo cancellation.",
+   "summary": "The Larkspur project documents a desktop implementation with 4-bit and 8-bit weights, reports testing on a laptop, and recommends the web page for echo cancell…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A3"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A3",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/the-larkspur-project-documents-a-desktop-implementation-with.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T10:00:00Z"
+  },
+  {
+   "id": "C2",
+   "text": "Wren documents speech recognition and synthesis interfaces, streaming examples, quantization, and small-model candidates including Plover 0.6B and Dunlin 82M; this does not establish end-to-end conversational performance.",
+   "summary": "Wren documents speech recognition and synthesis interfaces, streaming examples, quantization, and small-model candidates including Plover 0.6B and Dunlin 82M;…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A4"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A4",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/wren-documents-speech-recognition-and-synthesis-interfaces-streaming.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T10:00:00Z"
+  },
+  {
+   "id": "C3",
+   "text": "Fern Machines lists a Desk Mini configuration with 16GB unified memory in its technical specifications.",
+   "summary": "Fern Machines lists a Desk Mini configuration with 16GB unified memory in its technical specifications.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A6"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A6",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/fern-machines-lists-a-desk-mini-configuration-with.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T10:00:00Z"
+  },
+  {
+   "id": "C4",
+   "text": "A published 4-bit conversion of Sorrel 4B has documented loading and chat-server instructions.",
+   "summary": "A published 4-bit conversion of Sorrel 4B has documented loading and chat-server instructions.",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A7",
+    "A5"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A7",
+     "role": "evidence"
+    },
+    {
+     "ref": "A5",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/a-published-4-bit-conversion-of-sorrel-4b.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T10:00:00Z"
+  },
+  {
+   "id": "C5",
+   "text": "Wren documents HTTP speech and transcription interfaces and realtime transcription sockets, but its documented realtime protocol is not a complete audio-response interface.",
+   "summary": "Wren documents HTTP speech and transcription interfaces and realtime transcription sockets, but its documented realtime protocol is not a complete audio-respon…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A8"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A8",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/wren-documents-http-speech-and-transcription-interfaces-and.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T10:00:00Z"
+  },
+  {
+   "id": "C6",
+   "text": "The Plover developer reports an average English word error rate of 6.52% across eight named benchmark datasets in its model-card table, rising to 11.87% under its noise condition; these are the developer's own results.",
+   "summary": "The Plover developer reports an average English word error rate of 6.52% across eight named benchmark datasets in its model-card table, rising to 11.87% under…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A9"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A9",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/the-plover-developer-reports-an-average-english-word.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T10:00:00Z"
+  },
+  {
+   "id": "C7",
+   "text": "The Dunlin developer reports a warm median synthesis time of 174 ms versus 1561 ms for its pinned baseline on a 15-second clip, with peak memory 251 MB versus 794 MB; this is not end-to-end voice latency.",
+   "summary": "The Dunlin developer reports a warm median synthesis time of 174 ms versus 1561 ms for its pinned baseline on a 15-second clip, with peak memory 251 MB versus…",
+   "status": "asserted",
+   "load_bearing": false,
+   "sources": [
+    "A11"
+   ],
+   "about": [],
+   "citations": [
+    {
+     "ref": "A11",
+     "role": "evidence"
+    }
+   ],
+   "corroboration": 0,
+   "exposure": "bent",
+   "value": null,
+   "unit": null,
+   "notes": null,
+   "stances": [],
+   "rivals": [],
+   "tests": [],
+   "verified": [],
+   "derives_from": [],
+   "path": "claims/the-dunlin-developer-reports-a-warm-median-synthesis.md",
+   "by": "agent:codex",
+   "at": "2026-11-19T10:00:00Z"
+  }
+ ],
+ "questions": [
+  {
+   "id": "Q1",
+   "text": "What is the best way to run speech transcription on a small desktop computer?",
+   "reporting": [],
+   "status": "open",
+   "status_note": null,
+   "closed_reason": null,
+   "answered_at": null,
+   "path": "questions/q1.md",
+   "by": "human:reporter",
+   "at": "2026-11-19T08:00:00Z",
+   "review_by": null,
+   "reopen_when": [],
+   "resolves_via": [],
+   "formulations": [],
+   "evidence": [],
+   "answer": null,
+   "answer_revisions": []
+  }
+ ],
+ "decisions": [],
+ "commissions": [],
+ "passed": [],
+ "leads": []
+}

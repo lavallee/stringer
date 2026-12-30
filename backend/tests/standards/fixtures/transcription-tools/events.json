@@ -1,0 +1,80 @@
+[
+ {
+  "ts": "2026-11-19T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A3",
+  "to": "C",
+  "from": "?"
+ },
+ {
+  "ts": "2026-11-19T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A4",
+  "to": "C",
+  "from": "?"
+ },
+ {
+  "ts": "2026-11-19T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A5",
+  "to": "C",
+  "from": "?"
+ },
+ {
+  "ts": "2026-11-19T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A6",
+  "to": "C",
+  "from": "?"
+ },
+ {
+  "ts": "2026-11-19T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A7",
+  "to": "C",
+  "from": "?"
+ },
+ {
+  "ts": "2026-11-19T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A8",
+  "to": "C",
+  "from": "?"
+ },
+ {
+  "ts": "2026-11-19T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A9",
+  "to": "C",
+  "from": "?"
+ },
+ {
+  "ts": "2026-11-19T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A10",
+  "to": "C",
+  "from": "?"
+ },
+ {
+  "ts": "2026-11-19T09:00:00Z",
+  "actor": "agent:codex",
+  "op": "source.grade",
+  "id": "A11",
+  "to": "C",
+  "from": "?"
+ },
+ {
+  "ts": "2026-11-19T11:00:00Z",
+  "actor": "agent:codex",
+  "op": "claim.cite",
+  "id": "C4"
+ }
+]
