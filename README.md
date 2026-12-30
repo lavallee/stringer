@@ -77,9 +77,12 @@ chronology, the cast and the synopsis are mostly filled in by the agent.
 An agent that works through a notebook by itself needs the
 [Codex CLI](https://github.com/openai/codex), signed in with `codex login`. No API key is involved.
 The agent runs `flip` inside the notebook's directory in Codex's sandbox. What it reads in your
-notebook is sent to the model provider. If Codex is installed and signed in, opening a notebook also
-asks it to write a short synopsis, without being told to; to prevent that, sign out of Codex or run
-Stringer where `codex` is not on the `PATH`.
+notebook is sent to the model provider.
+
+The overview can carry a short synopsis of where the inquiry stands. Writing one sends what the
+notebook holds to the model provider, so it happens only when you press **Write it now** or
+**Rewrite it**. Set `STRINGER_AUTO_SYNOPSIS=1` to have it kept up to date whenever a notebook is
+opened or a run ends.
 
 One-off help, such as suggesting a table row or drafting a paragraph from chosen claims, uses Codex
 if it is there. It can also use any one of these:
@@ -104,6 +107,7 @@ Everything is an environment variable, and `serve` has options for the common on
 | `STRINGER_DESK` | the directory of notebooks (default `~/stringer`) |
 | `STRINGER_CONFIG` | the server's own state; `serve` puts it in the desk, under `.stringer-config`. Two servers must never share one |
 | `STRINGER_FLIP`, `STRINGER_PALLET`, `STRINGER_VIZIER` | where those programs are, if not on the `PATH` |
+| `STRINGER_AUTO_SYNOPSIS=1` | keep each synopsis up to date without being asked (off by default) |
 | `STRINGER_MAX_RUNS` | how many agent runs may work at once |
 | `STRINGER_QUICK_MODEL`, `STRINGER_THOROUGH_MODEL`, and `_EFFORT` for each | the Codex models for short and long work |
 | `STRINGER_TRANSCRIBE_COMMAND` | a command that prints the transcript of an uploaded recording |

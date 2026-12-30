@@ -144,8 +144,9 @@ class Hub:
     def __init__(self, slug: str, root: str, flip: Flip, *, debounce: float = DEBOUNCE, watch: bool = True,
                  pictures: Pictures | None = None, config_dir: str | None = None, ask: Ask | None = None,
                  after_revision: list[Callable[[Hub], Awaitable[Any]]] | None = None,
-                 also_changed: dict[str, list[str]] | None = None) -> None:
+                 also_changed: dict[str, list[str]] | None = None, auto_standing: bool = False) -> None:
         self.slug = slug
+        self.auto_standing = auto_standing  # rewrite the synopsis unasked, which sends the notebook to a model
         self.after_revision = after_revision if after_revision is not None else []
         self.also_changed = also_changed if also_changed is not None else {}
         self.root = root
@@ -323,7 +324,10 @@ class Hub:
             self.publish({"type": "rev", "rev": self.rev, "changed": ["standing"]})
 
     def restand_soon(self, *, force: bool = False) -> None:
-        """Rewrite the synopsis in the background (see ``restand``)."""
+        """Rewrite the synopsis in the background (see ``restand``): when a person asks (``force``),
+        or when the notebook has moved if the desk's owner has turned that on."""
+        if not force and not self.auto_standing:
+            return
         if self._restanding is not None and not self._restanding.done():
             return
         self._restanding = asyncio.get_running_loop().create_task(self.restand(force=force), name=f"standing {self.slug}")
@@ -424,8 +428,9 @@ class Hubs:
 
     def __init__(self, desk: str, flip: Flip, *, idle: float = IDLE_SECONDS, debounce: float = DEBOUNCE,
                  watch: bool = True, pictures: Pictures | None = None, config_dir: str | None = None,
-                 ask: Ask | None = None) -> None:
+                 ask: Ask | None = None, auto_standing: bool = False) -> None:
         self.desk = desk
+        self.auto_standing = auto_standing
         self.flip = flip
         self.idle_seconds = idle
         self.debounce = debounce
@@ -454,7 +459,7 @@ class Hubs:
             raise NoNotebook(f'No notebook "{slug}" on this desk.')
         hub = Hub(slug, nb["path"], self.flip, debounce=self.debounce, watch=self.watch, pictures=self.pictures,
                   config_dir=self.config_dir, ask=self.ask, after_revision=self.after_revision,
-                  also_changed=self.also_changed)
+                  also_changed=self.also_changed, auto_standing=self.auto_standing)
         self.hubs[slug] = hub
         return hub
 

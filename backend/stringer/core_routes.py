@@ -321,8 +321,8 @@ async def _stream(services: Any, hub: Hub, after: int | None):
             yield Event(event, id=seq)
         if hub.body is not None:
             yield Event({"type": "rev", "rev": hub.rev, "changed": hub.names()})
-        # As the first version did on each new tab: make sure the picture is there, then bring the
-        # synopsis up to date unless the agent is mid-turn (its turn's end does that).
+        # As the first version did on each new tab: make sure the picture is there, then, where
+        # the owner has turned that on, bring the synopsis up to date unless the agent is mid-turn (its turn's end does that).
         _background(_settle(services, hub))
         while True:
             event = await sub.get()  # the stream helper sends the keep-alives

@@ -16,6 +16,7 @@ from starlette.testclient import TestClient
 from stringer import features
 from stringer.app import create_app
 from stringer.authz import READ_ONLY, need
+from stringer.core_routes import _settle
 from stringer.jobs import Jobs
 from stringer.settings import Settings
 from stringer.standing import basis
@@ -291,6 +292,26 @@ def test_the_synopsis_is_rewritten_on_request_and_kept_where_the_node_server_kep
     # A new server reads the saved synopsis back.
     with TestClient(desk.app()) as client:
         assert client.get(f"/api/nb/{SLUG}/standing").json()["standing"] == standing
+
+
+@pytest.mark.parametrize(("env", "asked"), [({}, 0), ({"STRINGER_AUTO_SYNOPSIS": "1"}, 1)])
+async def test_opening_a_notebook_sends_nothing_to_a_model_unless_the_owner_turned_that_on(tmp_path, env, asked):
+    calls = []
+
+    async def ask(prompt, schema, *, cwd, timeout):
+        calls.append(prompt)
+        raise RuntimeError("asked")
+
+    app = Desk(tmp_path, **env).app(ask=ask)
+    hub = app.services.hubs.get(SLUG)
+    await _settle(app.services, hub)  # what each new tab does
+    if hub._restanding is not None:
+        await hub._restanding
+    assert len(calls) == asked
+    hub.restand_soon(force=True)  # a person pressed the button
+    await hub._restanding
+    assert len(calls) == asked + 1
+    await hub.close()
 
 
 async def test_a_failed_synopsis_says_so_and_names_standing_as_changed(desk):

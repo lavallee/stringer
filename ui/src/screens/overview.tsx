@@ -123,6 +123,7 @@ function Synopsis({ read }: { read: SynopsisRead | null }) {
         <button type="button" className="underline underline-offset-2 hover:no-underline disabled:no-underline disabled:opacity-60" disabled={writing} onClick={rewrite}>
           {writing ? "Writing…" : headline ? "Rewrite it" : "Write it now"}
         </button>
+        {!headline && !writing && <span>This sends what the notebook holds to the model Stringer is set up to use.</span>}
       </p>
       <ActStatus error={act.error || read.error || undefined} />
     </div>

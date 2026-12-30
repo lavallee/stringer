@@ -647,7 +647,7 @@ _tasks: set[asyncio.Task[Any]] = set()
 async def _after_run(services: Any, slug: str, card_id: str, state: str) -> None:
     try:
         hub = services.hubs.get(slug)
-        # The notebook has moved; the synopsis is rewritten from what it now holds.
+        # The notebook has moved; the synopsis is rewritten from what it now holds, if that is turned on.
         await hub.refresh()
         if not services.runner.busy(slug):
             hub.restand_soon()

@@ -63,6 +63,7 @@ def create_app(settings: Settings | None = None, *, spawn: Spawn | None = None, 
     admin = Admin(app=APP_ID, web_dir=web_dir or WEB_DIR, allowed_groups=table.allowed, dev=dev, **auth["admin"])
     flip = Flip(settings.flip, settings.environ)
     hubs = Hubs(settings.desk, flip, watch=watch, pictures=pictures(), config_dir=settings.config_dir,
+                auto_standing=settings.environ.get("STRINGER_AUTO_SYNOPSIS") == "1",
                 **({"debounce": debounce} if debounce is not None else {}))
 
     async def brief(slug: str) -> str | None:
@@ -74,7 +75,7 @@ def create_app(settings: Settings | None = None, *, spawn: Spawn | None = None, 
 
     async def turn_ended(key: str, status: Any) -> None:
         # When the agent finishes a piece of work, the picture is rebuilt from what the notebook
-        # now holds, and the synopsis rewritten if that moved it.
+        # now holds, and the synopsis rewritten if that moved it and the owner has turned that on.
         hub = hubs.peek(key.split("#")[0])
         if hub is not None:
             await hub.refresh()
