@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>stringer · A reporter's workbench over flip notebooks</title>
+<meta name="description" content="A reporter's workbench for investigating one question at a time, over flip notebooks.">
+<meta property="og:title" content="stringer · A reporter's workbench over flip notebooks">
+<meta property="og:description" content="Collect sources, check claims by written rule, ask a person only what rules cannot decide, and ship a reproducible package.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="admiralty-oss.css">
+<style>
+  .adm-cmdbar { max-width: 100%; overflow: hidden; }
+  .adm-cmdbar code { overflow-x: auto; min-width: 0; }
+  .adm-copy-btn { flex-shrink: 0; }
+  .adm-shot { width: 100%; height: auto; border-radius: 3px; border: 1px solid var(--rule-d); background: #fff; }
+  .adm-caption { margin: 12px 0 0; font-size: 14px; color: var(--mist); max-width: 72ch; }
+  .adm-codeblock { background: var(--code-bg); color: var(--code-fg); border: 1px solid var(--code-border); border-radius: var(--radius); padding: 16px 18px; overflow-x: auto; font: 400 13.5px/1.55 var(--data); margin: 16px 0; }
+  .adm-prose { max-width: 68ch; color: var(--muted); margin: 0 0 16px; }
+</style>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5KKW832H"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- lf:head -->
+<link rel="icon" type="image/svg+xml" href="lf/favicon.svg">
+<meta property="og:image" content="https://lavallee.github.io/stringer/lf/card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lavallee.github.io/stringer/lf/card.png">
+<link rel="stylesheet" href="lf/lyra-shell.css">
+<script src="lf/lyra-shell.js"></script>
+<!-- /lf:head -->
+</head>
+<body>
+<!-- lf:header -->
+<header class="lf-bar">
+  <div class="lf-wrap">
+   <nav class="lf-nav" aria-label="Primary">
+    <div class="lf-id"><a class="lf-brand" href="index.html"><img src="lf/mark.svg" alt="" width="25" height="34"><span class="lf-name">stringer</span></a> <span class="lf-ver">v0.1.0</span></div>
+    <div class="lf-links">
+      <a href="index.html#quickstart">Quickstart</a>
+      <a href="index.html#demo">Demo</a>
+      <a href="index.html#guide">Guide</a>
+      <a href="index.html#compare">Compare</a>
+      <a href="https://github.com/lavallee/stringer">GitHub</a>
+    </div>
+    <button type="button" class="lf-theme" aria-label="Switch between light and dark">Dark</button>
+   </nav>
+  </div>
+</header>
+<!-- /lf:header -->
+
+<div class="adm-hero-band">
+  <div class="adm-wrap">
+    <section class="adm-hero">
+      <h1>Investigate one question at a time.</h1>
+      <p class="adm-lede">
+        A local reporter's workbench over <a href="https://lavallee.github.io/flip/">flip</a> notebooks:
+        collect hashed sources, settle routine checks by written rule, and publish a reproducible evidence package.
+      </p>
+
+      <div class="adm-cta-row">
+        <div class="adm-cmdbar"><code><span class="adm-prompt" aria-hidden="true">$ </span><span data-cmd>uv tool install flip-notebook &amp;&amp; git clone https://github.com/lavallee/stringer</span></code><button type="button" class="adm-copy-btn">Copy</button></div>
+        <a class="adm-btn-primary" href="#quickstart">Start the workbench</a>
+        <a class="adm-btn-ghost" href="https://github.com/lavallee/stringer/blob/main/docs/standards.md">Written standards</a>
+      </div>
+
+      <div class="adm-panel" id="demo">
+        <div class="adm-panel-bar">
+          <code>uv run stringer serve --desk ~/stringer --open</code>
+          <span class="adm-muted">http://127.0.0.1:8896/ · sample-solar-schools</span>
+        </div>
+        <div class="adm-panel-body">
+          <img class="adm-shot" src="claims.png" alt="Stringer claims view showing each claim's standing and the source it rests on">
+          <p class="adm-caption">
+            The claims view in the built-in sample notebook: every claim carries its standing and links directly to the held source copy in <code>flip</code>.
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<main class="adm-main">
+  <section class="adm-section" id="quickstart">
+    <div class="adm-wrap">
+      <h2>Quick start</h2>
+      <p class="adm-section-lead">
+        Requires <a href="https://docs.astral.sh/uv/">uv</a> (Python 3.11+), Node 22+, and <code>flip-notebook</code> 0.26+. Works without any AI model.
+      </p>
+<pre class="adm-codeblock">uv tool install flip-notebook
+flip config init                 # so flip can capture web pages
+
+git clone https://github.com/lavallee/stringer &amp;&amp; cd stringer
+uv sync
+(cd ui &amp;&amp; npm ci &amp;&amp; npm run build)
+
+uv run stringer doctor
+uv run stringer serve --desk ~/stringer --open</pre>
+      <p class="adm-prose">
+        Open <code>http://127.0.0.1:8896/</code> and choose <strong>Try a sample notebook</strong> for a small invented story
+        about school solar panels, or start your own inquiry. With Docker, <code>docker compose up --build</code> serves the same
+        workbench with <code>flip</code> included.
+      </p>
+<pre class="adm-codeblock">uv run stringer export ~/stringer/sample-solar-schools --format markdown
+uv run stringer package ~/stringer/sample-solar-schools --out /tmp/solar --draft
+uv run stringer reproduce /tmp/solar</pre>
+      <div class="adm-source">
+        <strong>Release gate:</strong> <code>export</code> writes <code>markdown</code>, <code>html</code>, <code>cms</code>, or <code>docx</code>.
+        Without <code>--draft</code>, <code>package</code> refuses until the notebook passes its release checks.
+        <code>reproduce</code> verifies every file in the static package and recomputes recorded derivations.
+      </div>
+    </div>
+  </section>
+
+  <section class="adm-section" id="guide">
+    <div class="adm-wrap">
+      <h2>How the workbench divides the work</h2>
+      <p class="adm-section-lead">
+        Stringer never edits notebook files directly. Every source and claim goes through <code>flip</code>, so your notebook remains plain files you own.
+      </p>
+      <ul class="adm-rows">
+        <li class="adm-row">
+          <h3>Plain-file custody</h3>
+          <p>Each inquiry is a directory under your desk (<code>~/stringer</code>). Sources are stored as hashed copies with grades; claims cite those copies.</p>
+        </li>
+        <li class="adm-row">
+          <h3>Written rules for routine checks</h3>
+          <p>Lexical standards verify whether a quoted passage actually appears in the held copy or whether a derived number recomputes from its table. See <a href="https://github.com/lavallee/stringer/blob/main/docs/standards.md">docs/standards.md</a> for each rule and how it fails.</p>
+        </li>
+        <li class="adm-row">
+          <h3>Human calls where judgment belongs</h3>
+          <p>The reporter decides what to pursue, contacting anyone, adverse claims about identifiable people, lead claims, rights, and publishing.</p>
+        </li>
+        <li class="adm-row">
+          <h3>Optional agent runs</h3>
+          <p>Send a sandboxed Codex CLI agent after a question with a plan and budget, or use OpenAI, Anthropic, Ollama, <a href="https://lavallee.github.io/somm/">somm</a>, or your own CLI for one-off drafting and table help.</p>
+        </li>
+        <li class="adm-row">
+          <h3>Datasets &amp; charts</h3>
+          <p>Pairs with <a href="https://github.com/lavallee/pallet">pallet</a> for hash-pinned dataset releases and <a href="https://lavallee.github.io/vizier/">vizier</a> (<code>datavizier</code>) to suggest and draw charts.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="adm-section" id="compare">
+    <div class="adm-wrap">
+      <h2>Stringer, flip, and chat-based research</h2>
+      <p class="adm-section-lead">
+        Why add a workbench on top of <code>flip</code> instead of working in raw chat or a document editor.
+      </p>
+      <div class="adm-table-wrap">
+        <table class="adm-table">
+          <thead>
+            <tr>
+              <th>Tool</th>
+              <th>Source custody</th>
+              <th>Verification</th>
+              <th>Output</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>stringer</strong></td>
+              <td>Delegates to <code>flip</code> (hashed copies, plain files)</td>
+              <td>Written lexical rules + explicit human sign-off gates</td>
+              <td>Static reproducible evidence package + Markdown/HTML/CMS/DOCX</td>
+            </tr>
+            <tr>
+              <td><a href="https://lavallee.github.io/flip/">flip</a> (CLI)</td>
+              <td>Plain-file notebook with SHA-256 copies and grades</td>
+              <td>CLI doctor, claim links, and quote checks</td>
+              <td>Portable plain-file research notebook</td>
+            </tr>
+            <tr>
+              <td>Chat / deep research</td>
+              <td>Links in transcripts that can rot or change</td>
+              <td>Model self-report</td>
+              <td>Prose answer without a verifiable evidence bundle</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="adm-source">
+        <strong>Early software:</strong> one server process per state directory, Codex is the only runner for long autonomous runs,
+        and rules are lexical — they confirm a passage is in the document, not that it means what a claim says.
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- lf:footer -->
+<footer class="lf-foot">
+ <div class="lf-wrap">
+  <div class="lf-foot-top">
+   <a class="lf-brand lf-id" href="https://lyra-forge.com/open-source/"><img src="lf/mark.svg" alt="" width="25" height="34"><span class="lf-name">Lyra Forge open source</span></a>
+   <div class="lf-project"><a href="https://github.com/lavallee/stringer">Source</a><a href="https://github.com/lavallee/stringer/blob/main/LICENSE">MIT license</a></div>
+  </div>
+  <nav class="lf-family" aria-label="Lyra Forge open-source tools">
+   <div><h2>Collaborate</h2><ul><li><a href="https://lavallee.github.io/toucan/">toucan</a></li><li><a href="https://lavallee.github.io/leyline/">leyline</a></li><li><a href="https://lavallee.github.io/artoo/">artoo</a></li><li><a href="https://lavallee.github.io/vizier/">vizier</a></li><li><a href="https://lavallee.github.io/des/">des</a></li><li><a href="https://lavallee.github.io/copycat/">copycat</a></li></ul></div>
+   <div><h2>Research &amp; data</h2><ul><li><a href="https://lavallee.github.io/flip/">flip</a></li><li><a href="https://lavallee.github.io/stringer/" aria-current="page">stringer</a></li><li><a href="https://lavallee.github.io/flip-genealogy/">flip-genealogy</a></li><li><a href="https://lavallee.github.io/aldus/">aldus</a></li><li><a href="https://lavallee.github.io/tycho/">tycho</a></li><li><a href="https://kickstand.fyi/">kickstand</a></li></ul></div>
+   <div><h2>Work &amp; knowledge</h2><ul><li><a href="https://lavallee.github.io/daymark/">daymark</a></li><li><a href="https://lavallee.github.io/eno/">eno</a></li></ul></div>
+   <div><h2>Agent skills</h2><ul><li><a href="https://lavallee.github.io/spindle/">spindle</a></li><li><a href="https://lavallee.github.io/yoinker/">yoinker</a></li></ul></div>
+   <div><h2>Infrastructure</h2><ul><li><a href="https://lavallee.github.io/somm/">somm</a></li><li><a href="https://lavallee.github.io/gipper/">gipper</a></li><li><a href="https://lavallee.github.io/milton/">milton</a></li><li><a href="https://lavallee.github.io/chip/">chip</a></li></ul></div>
+  </nav>
+  <div class="lf-foot-meta"><span>stringer is made by <a href="https://lavallee.github.io/">Marc Lavallee</a> at <a href="https://lyra-forge.com/">Lyra Forge</a>.</span><a href="https://github.com/lyra-forge/marketplace">Plugins for Claude Code and Codex</a></div>
+ </div>
+</footer>
+<!-- /lf:footer -->
+<script>
+document.querySelectorAll('.adm-copy-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const cmd = btn.closest('.adm-cmdbar')?.querySelector('[data-cmd]')?.textContent?.trim();
+    if (!cmd) return;
+    navigator.clipboard?.writeText(cmd).then(() => {
+      const old = btn.textContent;
+      btn.textContent = 'Copied';
+      setTimeout(() => { btn.textContent = old; }, 1400);
+    });
+  });
+});
+</script>
+</body>
+</html>
